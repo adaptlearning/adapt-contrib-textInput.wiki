@@ -1,4 +1,4 @@
-#adapt-contrib-textInput
+#Text Input
 
 **Text Input** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
