@@ -1,5 +1,5 @@
 ##Usage  
-To Do: Add bullets describing situations **Text Input** is good at addressing. 
++ **Text Input** components let learners enter their own answers, which is great for questions that require a bit more flexibility.   
 
 ###Layouts
 Single or spanned (full width).
@@ -10,8 +10,6 @@ If spanned, it will resize to a single width
 ##Tips
 
 Here are some techniques for getting the most from **Text Input**:  
-
-+ **Text Input** components let learners enter their own answers, which is great for questions that require a bit more flexibility.   
 
 + Need your learners to do a calculation and don’t want to provide options? This component will allow learners to enter their own answers as either numbers or words. 
 
